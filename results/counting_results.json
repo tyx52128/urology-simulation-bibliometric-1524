@@ -1,0 +1,515 @@
+{
+  "records": 1524,
+  "unmatched_records": 5,
+  "parse_validation": {
+    "note": "reproduced full-counting record counts vs VOSviewer nodes export",
+    "nodes": [
+      {
+        "country": "United States",
+        "vosviewer_full": 615,
+        "parsed_full": 615,
+        "ratio": 1.0
+      },
+      {
+        "country": "United Kingdom",
+        "vosviewer_full": 272,
+        "parsed_full": 261,
+        "ratio": 0.96
+      },
+      {
+        "country": "Italy",
+        "vosviewer_full": 146,
+        "parsed_full": 146,
+        "ratio": 1.0
+      },
+      {
+        "country": "Canada",
+        "vosviewer_full": 145,
+        "parsed_full": 144,
+        "ratio": 0.993
+      },
+      {
+        "country": "Germany",
+        "vosviewer_full": 118,
+        "parsed_full": 118,
+        "ratio": 1.0
+      },
+      {
+        "country": "Netherlands",
+        "vosviewer_full": 107,
+        "parsed_full": 106,
+        "ratio": 0.991
+      },
+      {
+        "country": "China",
+        "vosviewer_full": 82,
+        "parsed_full": 82,
+        "ratio": 1.0
+      },
+      {
+        "country": "Belgium",
+        "vosviewer_full": 77,
+        "parsed_full": 77,
+        "ratio": 1.0
+      },
+      {
+        "country": "Spain",
+        "vosviewer_full": 75,
+        "parsed_full": 75,
+        "ratio": 1.0
+      },
+      {
+        "country": "France",
+        "vosviewer_full": 61,
+        "parsed_full": 61,
+        "ratio": 1.0
+      },
+      {
+        "country": "Greece",
+        "vosviewer_full": 56,
+        "parsed_full": 56,
+        "ratio": 1.0
+      },
+      {
+        "country": "Brazil",
+        "vosviewer_full": 55,
+        "parsed_full": 55,
+        "ratio": 1.0
+      },
+      {
+        "country": "Japan",
+        "vosviewer_full": 51,
+        "parsed_full": 51,
+        "ratio": 1.0
+      },
+      {
+        "country": "Turkey",
+        "vosviewer_full": 49,
+        "parsed_full": 49,
+        "ratio": 1.0
+      },
+      {
+        "country": "Australia",
+        "vosviewer_full": 44,
+        "parsed_full": 44,
+        "ratio": 1.0
+      },
+      {
+        "country": "Denmark",
+        "vosviewer_full": 42,
+        "parsed_full": 41,
+        "ratio": 0.976
+      },
+      {
+        "country": "India",
+        "vosviewer_full": 40,
+        "parsed_full": 40,
+        "ratio": 1.0
+      },
+      {
+        "country": "Austria",
+        "vosviewer_full": 38,
+        "parsed_full": 38,
+        "ratio": 1.0
+      },
+      {
+        "country": "Ireland",
+        "vosviewer_full": 27,
+        "parsed_full": 27,
+        "ratio": 1.0
+      },
+      {
+        "country": "Switzerland",
+        "vosviewer_full": 27,
+        "parsed_full": 27,
+        "ratio": 1.0
+      },
+      {
+        "country": "Egypt",
+        "vosviewer_full": 24,
+        "parsed_full": 24,
+        "ratio": 1.0
+      },
+      {
+        "country": "Sweden",
+        "vosviewer_full": 23,
+        "parsed_full": 23,
+        "ratio": 1.0
+      },
+      {
+        "country": "Portugal",
+        "vosviewer_full": 22,
+        "parsed_full": 22,
+        "ratio": 1.0
+      },
+      {
+        "country": "South Korea",
+        "vosviewer_full": 18,
+        "parsed_full": 18,
+        "ratio": 1.0
+      },
+      {
+        "country": "Russia",
+        "vosviewer_full": 18,
+        "parsed_full": 18,
+        "ratio": 1.0
+      },
+      {
+        "country": "Singapore",
+        "vosviewer_full": 16,
+        "parsed_full": 16,
+        "ratio": 1.0
+      },
+      {
+        "country": "Romania",
+        "vosviewer_full": 14,
+        "parsed_full": 14,
+        "ratio": 1.0
+      },
+      {
+        "country": "Poland",
+        "vosviewer_full": 14,
+        "parsed_full": 14,
+        "ratio": 1.0
+      },
+      {
+        "country": "Saudi Arabia",
+        "vosviewer_full": 12,
+        "parsed_full": 12,
+        "ratio": 1.0
+      },
+      {
+        "country": "Israel",
+        "vosviewer_full": 11,
+        "parsed_full": 9,
+        "ratio": 0.818
+      },
+      {
+        "country": "Malaysia",
+        "vosviewer_full": 11,
+        "parsed_full": 11,
+        "ratio": 1.0
+      },
+      {
+        "country": "Norway",
+        "vosviewer_full": 10,
+        "parsed_full": 10,
+        "ratio": 1.0
+      },
+      {
+        "country": "Pakistan",
+        "vosviewer_full": 10,
+        "parsed_full": 10,
+        "ratio": 1.0
+      },
+      {
+        "country": "South Africa",
+        "vosviewer_full": 10,
+        "parsed_full": 10,
+        "ratio": 1.0
+      },
+      {
+        "country": "Mexico",
+        "vosviewer_full": 9,
+        "parsed_full": 9,
+        "ratio": 1.0
+      },
+      {
+        "country": "United Arab Emirates",
+        "vosviewer_full": 8,
+        "parsed_full": 8,
+        "ratio": 1.0
+      },
+      {
+        "country": "Czechia",
+        "vosviewer_full": 7,
+        "parsed_full": 7,
+        "ratio": 1.0
+      },
+      {
+        "country": "Iran",
+        "vosviewer_full": 6,
+        "parsed_full": 6,
+        "ratio": 1.0
+      },
+      {
+        "country": "Thailand",
+        "vosviewer_full": 6,
+        "parsed_full": 6,
+        "ratio": 1.0
+      },
+      {
+        "country": "Argentina",
+        "vosviewer_full": 5,
+        "parsed_full": 5,
+        "ratio": 1.0
+      },
+      {
+        "country": "Chile",
+        "vosviewer_full": 5,
+        "parsed_full": 5,
+        "ratio": 1.0
+      },
+      {
+        "country": "Indonesia",
+        "vosviewer_full": 5,
+        "parsed_full": 5,
+        "ratio": 1.0
+      },
+      {
+        "country": "Nigeria",
+        "vosviewer_full": 4,
+        "parsed_full": 4,
+        "ratio": 1.0
+      },
+      {
+        "country": "Ethiopia",
+        "vosviewer_full": 4,
+        "parsed_full": 4,
+        "ratio": 1.0
+      },
+      {
+        "country": "Senegal",
+        "vosviewer_full": 4,
+        "parsed_full": 4,
+        "ratio": 1.0
+      },
+      {
+        "country": "Finland",
+        "vosviewer_full": 3,
+        "parsed_full": 3,
+        "ratio": 1.0
+      },
+      {
+        "country": "Taiwan",
+        "vosviewer_full": 3,
+        "parsed_full": 3,
+        "ratio": 1.0
+      },
+      {
+        "country": "Vietnam",
+        "vosviewer_full": 3,
+        "parsed_full": 3,
+        "ratio": 1.0
+      },
+      {
+        "country": "Philippines",
+        "vosviewer_full": 3,
+        "parsed_full": 3,
+        "ratio": 1.0
+      },
+      {
+        "country": "Benin",
+        "vosviewer_full": 3,
+        "parsed_full": 3,
+        "ratio": 1.0
+      },
+      {
+        "country": "Kazakhstan",
+        "vosviewer_full": 3,
+        "parsed_full": 3,
+        "ratio": 1.0
+      },
+      {
+        "country": "Cameroon",
+        "vosviewer_full": 3,
+        "parsed_full": 3,
+        "ratio": 1.0
+      },
+      {
+        "country": "Kenya",
+        "vosviewer_full": 3,
+        "parsed_full": 3,
+        "ratio": 1.0
+      },
+      {
+        "country": "Colombia",
+        "vosviewer_full": 2,
+        "parsed_full": 0,
+        "ratio": 0.0
+      },
+      {
+        "country": "Kuwait",
+        "vosviewer_full": 2,
+        "parsed_full": 0,
+        "ratio": 0.0
+      },
+      {
+        "country": "Serbia",
+        "vosviewer_full": 2,
+        "parsed_full": 0,
+        "ratio": 0.0
+      },
+      {
+        "country": "Slovenia",
+        "vosviewer_full": 2,
+        "parsed_full": 0,
+        "ratio": 0.0
+      },
+      {
+        "country": "Rwanda",
+        "vosviewer_full": 2,
+        "parsed_full": 0,
+        "ratio": 0.0
+      },
+      {
+        "country": "Qatar",
+        "vosviewer_full": 2,
+        "parsed_full": 0,
+        "ratio": 0.0
+      },
+      {
+        "country": "Hungary",
+        "vosviewer_full": 2,
+        "parsed_full": 0,
+        "ratio": 0.0
+      },
+      {
+        "country": "Morocco",
+        "vosviewer_full": 2,
+        "parsed_full": 0,
+        "ratio": 0.0
+      },
+      {
+        "country": "Uganda",
+        "vosviewer_full": 1,
+        "parsed_full": 0,
+        "ratio": 0.0
+      },
+      {
+        "country": "Guatemala",
+        "vosviewer_full": 1,
+        "parsed_full": 0,
+        "ratio": 0.0
+      },
+      {
+        "country": "Panama",
+        "vosviewer_full": 1,
+        "parsed_full": 0,
+        "ratio": 0.0
+      },
+      {
+        "country": "New Zealand",
+        "vosviewer_full": 1,
+        "parsed_full": 0,
+        "ratio": 0.0
+      },
+      {
+        "country": "Slovakia",
+        "vosviewer_full": 1,
+        "parsed_full": 0,
+        "ratio": 0.0
+      },
+      {
+        "country": "Costa Rica",
+        "vosviewer_full": 1,
+        "parsed_full": 0,
+        "ratio": 0.0
+      }
+    ]
+  },
+  "full_network": {
+    "nodes": 53,
+    "edges": 445,
+    "density": 0.3229,
+    "mean_degree": 16.79,
+    "lcc_nodes": 52,
+    "lcc_share": 0.981,
+    "avg_clustering": 0.718
+  },
+  "fractional_network": {
+    "nodes": 53,
+    "edges": 445,
+    "density": 0.3229,
+    "mean_degree": 16.79,
+    "lcc_nodes": 52,
+    "lcc_share": 0.981,
+    "avg_clustering": 0.718
+  },
+  "top10_full": [
+    {
+      "country": "United States",
+      "records": 615
+    },
+    {
+      "country": "United Kingdom",
+      "records": 261
+    },
+    {
+      "country": "Italy",
+      "records": 146
+    },
+    {
+      "country": "Canada",
+      "records": 144
+    },
+    {
+      "country": "Germany",
+      "records": 118
+    },
+    {
+      "country": "Netherlands",
+      "records": 106
+    },
+    {
+      "country": "China",
+      "records": 82
+    },
+    {
+      "country": "Belgium",
+      "records": 77
+    },
+    {
+      "country": "Spain",
+      "records": 75
+    },
+    {
+      "country": "France",
+      "records": 61
+    }
+  ],
+  "top10_fractional": [
+    {
+      "country": "United States",
+      "fractional_weight": 496.98
+    },
+    {
+      "country": "United Kingdom",
+      "fractional_weight": 163.18
+    },
+    {
+      "country": "Canada",
+      "fractional_weight": 103.92
+    },
+    {
+      "country": "Germany",
+      "fractional_weight": 69.42
+    },
+    {
+      "country": "Italy",
+      "fractional_weight": 66.98
+    },
+    {
+      "country": "China",
+      "fractional_weight": 65.2
+    },
+    {
+      "country": "Netherlands",
+      "fractional_weight": 59.0
+    },
+    {
+      "country": "Japan",
+      "fractional_weight": 41.75
+    },
+    {
+      "country": "Brazil",
+      "fractional_weight": 41.62
+    },
+    {
+      "country": "France",
+      "fractional_weight": 37.33
+    }
+  ],
+  "full_edges_total": 2260,
+  "frac_edges_weight_total": 446.0
+}

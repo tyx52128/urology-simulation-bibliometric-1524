@@ -1,0 +1,26 @@
+Web of Science Core Collection search string (reproducibility record)
+=======================================================================
+
+Database: Web of Science Core Collection (Clarivate)
+Export date: 23 November 2026
+Publication window: 2000-01-01 to 2025-12-31
+Document types retained: Article, Review (including Early Access variants)
+Language: English
+
+Boolean search string (TS = Topic, i.e. title/abstract/author keywords/Keywords Plus):
+
+TS=("urolog*" OR "genitourinary surgery" OR "endourolog*" OR "ureteroscop*"
+OR "cystoscop*" OR "prostatectom*" OR "nephrectom*" OR "nephrolithotom*"
+OR "renal stone" OR "urinary tract" OR bladder OR prostate OR kidney OR ureter)
+AND TS=("simulat*" OR simulator OR "virtual reality" OR "augmented reality"
+OR phantom OR cadaver OR "bench model" OR "dry lab" OR "wet lab" OR "box trainer"
+OR haptic OR "3D print*" OR "skills lab" OR model)
+AND TS=("educat*" OR teaching OR train* OR curriculum OR workshop OR resident*
+OR fellow* OR student* OR trainee* OR learner* OR skill* OR learning
+OR apprenticeship OR "procedural skill*")
+AND PY=2000–2025 AND DT=(Article OR Review) AND LA=English
+
+Screening: two independent reviewers applied the predefined topical and
+education-signal inclusion/exclusion rules; excluded records are itemised in
+the Supplementary Material (Online Resource 3). The final retained corpus
+contains 1,524 records.

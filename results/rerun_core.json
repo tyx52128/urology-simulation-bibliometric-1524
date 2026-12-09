@@ -1,0 +1,192 @@
+{
+  "A_corpus": {
+    "n": 1524,
+    "total_cites": 32768,
+    "mean_cites": 21.5,
+    "median_cites": 12.0,
+    "h_index": 73,
+    "n_journals": 418
+  },
+  "B_by_type": {
+    "groups": {
+      "empirical quantitative": {
+        "n": 1154,
+        "median": 10.5,
+        "q1": 4.0,
+        "q3": 23.0,
+        "mean": 19.68
+      },
+      "review": {
+        "n": 286,
+        "median": 16.0,
+        "q1": 7.0,
+        "q3": 34.0,
+        "mean": 30.09
+      },
+      "other": {
+        "n": 42,
+        "median": 11.0,
+        "q1": 3.25,
+        "q3": 27.75,
+        "mean": 18.19
+      },
+      "qualitative": {
+        "n": 30,
+        "median": 7.0,
+        "q1": 3.0,
+        "q3": 13.75,
+        "mean": 16.53
+      },
+      "retained (borderline, re-reviewed)": {
+        "n": 12,
+        "median": 16.0,
+        "q1": 3.0,
+        "q3": 24.5,
+        "mean": 15.92
+      }
+    },
+    "KW": {
+      "H": 32.543,
+      "p": 1.4815689342780728e-06,
+      "eta2H": 0.0188,
+      "k": 5,
+      "n": 1524
+    },
+    "pairwise": [
+      {
+        "a": "empirical quantitative",
+        "b": "review",
+        "U": 130761.5,
+        "p": 5.181152186373992e-08,
+        "r_biserial": -0.208,
+        "n_a": 1154,
+        "n_b": 286,
+        "q_BH": 0.0
+      },
+      {
+        "a": "empirical quantitative",
+        "b": "other",
+        "U": 24462.0,
+        "p": 0.9175391622205489,
+        "r_biserial": 0.009,
+        "n_a": 1154,
+        "n_b": 42,
+        "q_BH": 0.9904
+      },
+      {
+        "a": "empirical quantitative",
+        "b": "qualitative",
+        "U": 19758.5,
+        "p": 0.18521606116026712,
+        "r_biserial": 0.141,
+        "n_a": 1154,
+        "n_b": 30,
+        "q_BH": 0.463
+      },
+      {
+        "a": "empirical quantitative",
+        "b": "retained (borderline, re-reviewed)",
+        "U": 6938.5,
+        "p": 0.9903682317318929,
+        "r_biserial": 0.002,
+        "n_a": 1154,
+        "n_b": 12,
+        "q_BH": 0.9904
+      },
+      {
+        "a": "review",
+        "b": "other",
+        "U": 7215.0,
+        "p": 0.035149660316283686,
+        "r_biserial": 0.201,
+        "n_a": 286,
+        "n_b": 42,
+        "q_BH": 0.1172
+      },
+      {
+        "a": "review",
+        "b": "qualitative",
+        "U": 5730.0,
+        "p": 0.002488424862592421,
+        "r_biserial": 0.336,
+        "n_a": 286,
+        "n_b": 30,
+        "q_BH": 0.0124
+      },
+      {
+        "a": "review",
+        "b": "retained (borderline, re-reviewed)",
+        "U": 2055.0,
+        "p": 0.24688602109549918,
+        "r_biserial": 0.198,
+        "n_a": 286,
+        "n_b": 12,
+        "q_BH": 0.4938
+      },
+      {
+        "a": "other",
+        "b": "qualitative",
+        "U": 703.0,
+        "p": 0.40701450505397885,
+        "r_biserial": 0.116,
+        "n_a": 42,
+        "n_b": 30,
+        "q_BH": 0.6784
+      },
+      {
+        "a": "other",
+        "b": "retained (borderline, re-reviewed)",
+        "U": 261.5,
+        "p": 0.8512858749373035,
+        "r_biserial": 0.038,
+        "n_a": 42,
+        "n_b": 12,
+        "q_BH": 0.9904
+      },
+      {
+        "a": "qualitative",
+        "b": "retained (borderline, re-reviewed)",
+        "U": 164.5,
+        "p": 0.6756436733986018,
+        "r_biserial": -0.086,
+        "n_a": 30,
+        "n_b": 12,
+        "q_BH": 0.9652
+      }
+    ],
+    "recent_window": {
+      "n": 1117,
+      "review_n": 237,
+      "review_median": 14.0,
+      "empirical_n": 815,
+      "empirical_median": 8.0,
+      "p": 1.7294505371749374e-11,
+      "U": 124249.0,
+      "r_biserial": 0.287
+    }
+  },
+  "C_annualised": {
+    "KW": {
+      "H": 108.496,
+      "p": 1.5231095112930786e-22,
+      "eta2H": 0.0688
+    },
+    "recent_window": {
+      "review_median": 4.0,
+      "empirical_median": 1.8,
+      "p": 2.534775927171562e-21,
+      "r_biserial": 0.404
+    }
+  },
+  "I_decile": {
+    "threshold": 51,
+    "n": 153,
+    "review_in_decile": 44,
+    "review_share": 0.288,
+    "review_rest_share": 0.177,
+    "chi2_yates": 10.421,
+    "p_yates": 0.0012456827662674632,
+    "chi2_pearson": 11.138,
+    "p_pearson": 0.0008457764999720409
+  }
+}

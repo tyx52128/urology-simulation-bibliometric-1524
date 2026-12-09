@@ -1,0 +1,39 @@
+{
+  "A_1779": {
+    "n": 1779,
+    "total_cites": 43270,
+    "mean_cites": 24.32,
+    "h_index": 84,
+    "n_countries": 61,
+    "n_journals": 518,
+    "n_keywords": 5379
+  },
+  "B_1600": {
+    "n": 1600,
+    "total_cites": 38080,
+    "mean_cites": 23.8,
+    "h_index": 80,
+    "n_countries": 58,
+    "n_journals": 454,
+    "n_keywords": 4640
+  },
+  "C_1524": {
+    "n": 1524,
+    "total_cites": 32768,
+    "mean_cites": 21.5,
+    "h_index": 73,
+    "n_countries": 58,
+    "n_journals": 418,
+    "n_keywords": 4192
+  },
+  "重合度(C vs A)": {
+    "Top10国家": "10/10",
+    "Top10期刊": "10/10",
+    "Top15关键词": "14/15"
+  },
+  "重合度(C vs B)": {
+    "Top10国家": "10/10",
+    "Top10期刊": "10/10",
+    "Top15关键词": "14/15"
+  }
+}

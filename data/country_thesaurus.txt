@@ -1,0 +1,103 @@
+label	replace by
+united states	United States
+usa	United States
+u s a	United States
+america	United States
+england	United Kingdom
+scotland	United Kingdom
+wales	United Kingdom
+northern ireland	United Kingdom
+north ireland	United Kingdom
+uk	United Kingdom
+great britain	United Kingdom
+canada	Canada
+germany	Germany
+italy	Italy
+peoples r china	China
+china	China
+hong kong	China
+netherlands	Netherlands
+holland	Netherlands
+france	France
+japan	Japan
+brazil	Brazil
+spain	Spain
+australia	Australia
+india	India
+denmark	Denmark
+belgium	Belgium
+south korea	South Korea
+korea	South Korea
+greece	Greece
+austria	Austria
+switzerland	Switzerland
+turkey	Turkey
+turkiye	Turkey
+sweden	Sweden
+norway	Norway
+finland	Finland
+israel	Israel
+egypt	Egypt
+iran	Iran
+pakistan	Pakistan
+malaysia	Malaysia
+singapore	Singapore
+taiwan	Taiwan
+mexico	Mexico
+argentina	Argentina
+chile	Chile
+portugal	Portugal
+poland	Poland
+czech republic	Czechia
+czechia	Czechia
+hungary	Hungary
+croatia	Croatia
+serbia	Serbia
+slovenia	Slovenia
+russian federation	Russia
+russia	Russia
+ukraine	Ukraine
+ireland	Ireland
+new zealand	New Zealand
+south africa	South Africa
+nigeria	Nigeria
+thailand	Thailand
+indonesia	Indonesia
+vietnam	Vietnam
+colombia	Colombia
+peru	Peru
+uruguay	Uruguay
+romania	Romania
+bulgaria	Bulgaria
+saudi arabia	Saudi Arabia
+qatar	Qatar
+kuwait	Kuwait
+u arab emirates	United Arab Emirates
+uae	United Arab Emirates
+morocco	Morocco
+slovakia	Slovakia
+kazakhstan	Kazakhstan
+rwanda	Rwanda
+kenya	Kenya
+guatemala	Guatemala
+uganda	Uganda
+ethiopia	Ethiopia
+tanzania	Tanzania
+ghana	Ghana
+senegal	Senegal
+oman	Oman
+bahrain	Bahrain
+iraq	Iraq
+costa rica	Costa Rica
+panama	Panama
+ecuador	Ecuador
+lithuania	Lithuania
+latvia	Latvia
+estonia	Estonia
+bangladesh	Bangladesh
+philippines	Philippines
+cambodia	Cambodia
+zimbabwe	Zimbabwe
+botswana	Botswana
+cameroon	Cameroon
+benin	Benin

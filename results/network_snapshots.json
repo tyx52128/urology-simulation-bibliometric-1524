@@ -1,0 +1,69 @@
+{
+  "corpus_records": 1524,
+  "note": "Frozen network parameter snapshots. Each network's counting basis, tool, threshold and cluster count are recorded separately; do not mix node/edge counts across the co-occurrence map, the CiteSpace partition, and the co-citation map.",
+  "country_coauthorship": {
+    "figure": "Figure 2",
+    "tool": "VOSviewer 1.6.21",
+    "counting": "Full counting; Association strength normalisation",
+    "nodes": 52,
+    "edges": 446,
+    "density": 0.3237,
+    "mean_degree": 17.15,
+    "mean_clustering_coefficient": 0.719,
+    "largest_connected_component_nodes": 52,
+    "largest_connected_component_share": 1.0,
+    "multinational_records": 243,
+    "multinational_share": 0.159
+  },
+  "keyword_cooccurrence": {
+    "figure": "Figure 3",
+    "tool": "VOSviewer 1.6.21",
+    "field": "Author keywords (DE) + Keywords Plus (ID), normalised, deduplicated per record, controlled thesaurus applied",
+    "counting": "Full counting; Association strength normalisation",
+    "minimum_occurrences": 8,
+    "nodes": 236,
+    "edges": 7252,
+    "total_link_strength": 23749,
+    "clusters": 5,
+    "cluster_sizes": [110, 43, 34, 31, 18],
+    "resolution": 1.0,
+    "minimum_cluster_size": 5,
+    "display_filter": "minimum link strength 3; at most 200 strongest links per node (display layer only; full edge set retained)"
+  },
+  "citespace_cluster_partition": {
+    "figure": "Online Resource 10",
+    "tool": "CiteSpace",
+    "nodes": 1164,
+    "links": 5483,
+    "modularity_Q": 0.7226,
+    "weighted_mean_silhouette_S": 0.666,
+    "total_clusters": 73,
+    "clusters_in_main_lcc": 30,
+    "largest_connected_component_nodes": 1039,
+    "largest_connected_component_share": 0.89
+  },
+  "document_cocitation": {
+    "figure": "Figure 4",
+    "tool": "VOSviewer 1.6.21",
+    "counting": "Full counting; Association strength normalisation",
+    "minimum_cocitation_frequency": 15,
+    "nodes": 237,
+    "edges": 13336,
+    "total_link_strength": 36176,
+    "clusters": 5,
+    "cluster_sizes": [58, 53, 51, 45, 30],
+    "cluster_median_years": [2013, 2014, 2005, 2005, 2017]
+  },
+  "citation_bursts": {
+    "figure": "Online Resource 11",
+    "tool": "CiteSpace",
+    "strongest_burst_keywords": 25
+  },
+  "fractional_counting_sensitivity": {
+    "country_network_nodes": 53,
+    "country_network_edges": 445,
+    "density": 0.3229,
+    "mean_clustering_coefficient": 0.718,
+    "overlap_note": "Top-10 country ranking retained 8/10; United States and United Kingdom still leading; see results/counting_results.json"
+  }
+}

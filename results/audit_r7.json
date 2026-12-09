@@ -1,0 +1,176 @@
+{
+  "raw_record_distinct": 1340,
+  "raw_appearance_distinct": 1340,
+  "norm_record_distinct": 1326,
+  "norm_appearance_distinct": 1326,
+  "ge5_raw_record": 299,
+  "ge5_norm_record": 286,
+  "ge5_norm_appearance": 372,
+  "ge5_raw_appearance": 385,
+  "harvard_norm_record": 36,
+  "harvard_norm_appearance": 139,
+  "norm_record_top": [
+    [
+      "University of London",
+      104
+    ],
+    [
+      "University of California System",
+      79
+    ],
+    [
+      "King's College London",
+      77
+    ],
+    [
+      "Guy's & St Thomas' NHS Foundation Trust",
+      65
+    ],
+    [
+      "University of Toronto",
+      53
+    ],
+    [
+      "University of Texas System",
+      47
+    ],
+    [
+      "University of California Irvine",
+      46
+    ],
+    [
+      "Mayo Clinic",
+      43
+    ],
+    [
+      "Heidelberg University",
+      39
+    ],
+    [
+      "Harvard University",
+      36
+    ],
+    [
+      "University System of Ohio",
+      33
+    ],
+    [
+      "University of Southern California",
+      31
+    ],
+    [
+      "University of Texas Southwestern Medical Center",
+      30
+    ],
+    [
+      "Imperial College London",
+      30
+    ],
+    [
+      "University College London",
+      30
+    ],
+    [
+      "University of Patras",
+      29
+    ],
+    [
+      "University of Copenhagen",
+      29
+    ],
+    [
+      "San Raffaele University and Hospital",
+      29
+    ],
+    [
+      "Saint James's University Hospital",
+      27
+    ],
+    [
+      "KU Leuven",
+      27
+    ]
+  ],
+  "norm_appearance_top": [
+    [
+      "University of London",
+      159
+    ],
+    [
+      "Harvard University",
+      139
+    ],
+    [
+      "University of Toronto",
+      122
+    ],
+    [
+      "University of California System",
+      113
+    ],
+    [
+      "King's College London",
+      109
+    ],
+    [
+      "Guy's & St Thomas' NHS Foundation Trust",
+      81
+    ],
+    [
+      "University of Washington",
+      68
+    ],
+    [
+      "University of Texas System",
+      68
+    ],
+    [
+      "San Raffaele University and Hospital",
+      68
+    ],
+    [
+      "University of Minnesota",
+      65
+    ],
+    [
+      "Mayo Clinic",
+      65
+    ],
+    [
+      "University of Copenhagen",
+      59
+    ],
+    [
+      "Heidelberg University",
+      52
+    ],
+    [
+      "University of Wisconsin-Madison",
+      52
+    ],
+    [
+      "University of California Irvine",
+      51
+    ],
+    [
+      "University of Rochester",
+      51
+    ],
+    [
+      "University System of Ohio",
+      50
+    ],
+    [
+      "Johns Hopkins University",
+      50
+    ],
+    [
+      "State University System of Florida",
+      48
+    ],
+    [
+      "University College London",
+      47
+    ]
+  ]
+}

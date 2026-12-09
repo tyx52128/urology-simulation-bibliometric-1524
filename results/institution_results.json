@@ -1,0 +1,285 @@
+{
+  "normalized_record_top": [
+    [
+      "University of London",
+      104
+    ],
+    [
+      "University of California System",
+      79
+    ],
+    [
+      "King's College London",
+      77
+    ],
+    [
+      "Guy's & St Thomas' NHS Foundation Trust",
+      65
+    ],
+    [
+      "University of Toronto",
+      53
+    ],
+    [
+      "University of Texas System",
+      47
+    ],
+    [
+      "University of California Irvine",
+      46
+    ],
+    [
+      "Mayo Clinic",
+      43
+    ],
+    [
+      "Heidelberg University",
+      39
+    ],
+    [
+      "Harvard University",
+      36
+    ],
+    [
+      "University System of Ohio",
+      33
+    ],
+    [
+      "University of Southern California",
+      31
+    ],
+    [
+      "University of Texas Southwestern Medical Center",
+      30
+    ],
+    [
+      "Imperial College London",
+      30
+    ],
+    [
+      "University College London",
+      30
+    ],
+    [
+      "University of Patras",
+      29
+    ],
+    [
+      "University of Copenhagen",
+      29
+    ],
+    [
+      "San Raffaele University and Hospital",
+      29
+    ],
+    [
+      "Saint James's University Hospital",
+      27
+    ],
+    [
+      "KU Leuven",
+      27
+    ]
+  ],
+  "normalized_appearance_top": [
+    [
+      "University of London",
+      159
+    ],
+    [
+      "Harvard University",
+      139
+    ],
+    [
+      "University of Toronto",
+      122
+    ],
+    [
+      "University of California System",
+      113
+    ],
+    [
+      "King's College London",
+      109
+    ],
+    [
+      "Guy's & St Thomas' NHS Foundation Trust",
+      81
+    ],
+    [
+      "University of Washington",
+      68
+    ],
+    [
+      "University of Texas System",
+      68
+    ],
+    [
+      "San Raffaele University and Hospital",
+      68
+    ],
+    [
+      "University of Minnesota",
+      65
+    ],
+    [
+      "Mayo Clinic",
+      65
+    ],
+    [
+      "University of Copenhagen",
+      59
+    ],
+    [
+      "Heidelberg University",
+      52
+    ],
+    [
+      "University of Wisconsin-Madison",
+      52
+    ],
+    [
+      "University of California Irvine",
+      51
+    ],
+    [
+      "University of Rochester",
+      51
+    ],
+    [
+      "University System of Ohio",
+      50
+    ],
+    [
+      "Johns Hopkins University",
+      50
+    ],
+    [
+      "State University System of Florida",
+      48
+    ],
+    [
+      "University College London",
+      47
+    ]
+  ],
+  "raw_record_top": [
+    [
+      "University of London",
+      104
+    ],
+    [
+      "University of California System",
+      79
+    ],
+    [
+      "King's College London",
+      77
+    ],
+    [
+      "Guy's & St Thomas' NHS Foundation Trust",
+      65
+    ],
+    [
+      "University of Toronto",
+      53
+    ],
+    [
+      "University of Texas System",
+      47
+    ],
+    [
+      "University of California Irvine",
+      46
+    ],
+    [
+      "Mayo Clinic",
+      43
+    ],
+    [
+      "Ruprecht Karls University Heidelberg",
+      39
+    ],
+    [
+      "Harvard University",
+      36
+    ],
+    [
+      "University System of Ohio",
+      33
+    ],
+    [
+      "Harvard University Medical Affiliates",
+      31
+    ],
+    [
+      "University of Southern California",
+      31
+    ],
+    [
+      "University of Texas Southwestern Medical Center",
+      30
+    ],
+    [
+      "Imperial College London",
+      30
+    ],
+    [
+      "University College London",
+      30
+    ],
+    [
+      "University of Patras",
+      29
+    ],
+    [
+      "University of Copenhagen",
+      29
+    ],
+    [
+      "Vita-Salute San Raffaele University",
+      29
+    ],
+    [
+      "IRCCS Ospedale San Raffaele",
+      29
+    ]
+  ],
+  "network": {
+    "threshold": 5,
+    "nodes": 286,
+    "edges_any": 4306,
+    "tls_total": 7832,
+    "edges_w2": 1353
+  },
+  "thesaurus": {
+    "Harvard University": "Harvard University",
+    "Harvard University Medical Affiliates": "Harvard University",
+    "Harvard Medical School": "Harvard University",
+    "Harvard T.H. Chan School of Public Health": "Harvard University",
+    "Ruprecht Karls University Heidelberg": "Heidelberg University",
+    "Rigshospitalet": "Rigshospitalet, University of Copenhagen",
+    "University of Washington Seattle": "University of Washington",
+    "University of Washington": "University of Washington",
+    "University of Minnesota System": "University of Minnesota",
+    "University of Minnesota Twin Cities": "University of Minnesota",
+    "Johns Hopkins University": "Johns Hopkins University",
+    "Johns Hopkins Medicine": "Johns Hopkins University",
+    "University of Wisconsin System": "University of Wisconsin-Madison",
+    "University of Wisconsin Madison": "University of Wisconsin-Madison",
+    "University of Michigan": "University of Michigan",
+    "University of Michigan System": "University of Michigan",
+    "Adventist Health Services": "AdventHealth",
+    "AdventHealth": "AdventHealth",
+    "Academic Medical Center Amsterdam": "Amsterdam University Medical Centers",
+    "Amsterdam University Medical Center": "Amsterdam University Medical Centers",
+    "Maastricht University": "Maastricht University",
+    "Maastricht University Medical Centre (MUMC)": "Maastricht University",
+    "IRCCS Ospedale San Raffaele": "San Raffaele University and Hospital",
+    "Vita-Salute San Raffaele University": "San Raffaele University and Hospital",
+    "Cornell University": "Cornell University",
+    "Weill Cornell Medicine": "Cornell University",
+    "Henry Ford Health System": "Henry Ford Health",
+    "Henry Ford Hospital": "Henry Ford Health"
+  }
+}
